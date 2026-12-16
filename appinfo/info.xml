@@ -15,7 +15,7 @@
 	<bugs>https://jira.devops.telekom.de/projects/NMCLOUD/issues</bugs>
 	<repository>https://gitlab.devops.telekom.de/nextmagentacloud/nmcslup</repository>
 	<dependencies>
-		<nextcloud min-version="30" max-version="34"/>
+		<nextcloud min-version="32" max-version="35"/>
 	</dependencies>
     <background-jobs>
 	    <job>OCA\NextMagentaCloudSlup\Registration\SlupCircuitControlJob</job>
